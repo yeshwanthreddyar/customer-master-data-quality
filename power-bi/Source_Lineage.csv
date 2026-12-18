@@ -1,0 +1,8 @@
+﻿Source,Source ID,Master ID,Decision
+crm,C01,M001,Matched
+billing,B01,M001,Matched
+billing,B03,M002,Single source
+crm,C06,M003,Matched
+billing,B06,M003,Matched
+crm,C02,M004,Matched
+billing,B02,M004,Matched

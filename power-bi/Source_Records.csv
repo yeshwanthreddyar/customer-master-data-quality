@@ -1,0 +1,15 @@
+﻿Source,Source ID,Name,Normalized Email,City
+crm,C01,Asha Menon,asha@example.test,Bengaluru
+crm,C02,Vivek Rao,vivek@example.test,Mysuru
+crm,C03,Ira Sen,ira@example.test,Bengaluru
+crm,C04,Dev Patel,,Pune
+crm,C05,Neha Shah,team@example.test,Mumbai
+crm,C06,Ravi Jain,ravi@example.test,
+billing,B01,Asha Menon,asha@example.test,Bengaluru
+billing,B02,Vivek Rao,vivek@example.test,Bengaluru
+billing,B03,Nila Paul,nila@example.test,Kochi
+billing,B04,Rina Das,not-an-email,Pune
+billing,B05,Meera Das,team@example.test,Mumbai
+billing,B06,Ravi Jain,ravi@example.test,Chennai
+billing,B07,Ira Sen,ira@example.test,Bengaluru
+billing,B08,Ira Sen,ira@example.test,Bengaluru

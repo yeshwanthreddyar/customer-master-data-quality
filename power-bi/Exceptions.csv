@@ -1,0 +1,9 @@
+﻿Source,Source ID,Severity,Reason,Master ID
+crm,C04,BLOCK,Missing name or invalid email,
+billing,B04,BLOCK,Missing name or invalid email,
+crm,C03,BLOCK,Conflicting name or repeated source for email,
+billing,B07,BLOCK,Conflicting name or repeated source for email,
+billing,B08,BLOCK,Conflicting name or repeated source for email,
+crm,C05,BLOCK,Conflicting name or repeated source for email,
+billing,B05,BLOCK,Conflicting name or repeated source for email,
+crm,C02,REVIEW,City conflict: CRM preferred,M004
